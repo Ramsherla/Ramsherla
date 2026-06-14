@@ -1,120 +1,153 @@
 # 👋 Hi, I'm Ram Charan
 
-🎓 B.Tech CSE (Data Science) @ CMR Institute of Technology
+🎓 B.Tech in Computer Science & Engineering (Data Science)
 📍 Hyderabad, India
-📫 [sherlaramcharan25@gmail.com](mailto:sherlaramcharan25@gmail.com)
 
-🔗 [LinkedIn](https://linkedin.com/in/ramcharan-sherla)
-🔗 [GitHub](https://github.com/Ramsherla)
+📧 Email: [sherlaramcharan25@gmail.com](mailto:sherlaramcharan25@gmail.com)
+🔗 LinkedIn: https://linkedin.com/in/ramcharan-sherla
+🔗 GitHub: https://github.com/Ramsherla
 
 ---
 
 ## 🚀 About Me
 
-I am a Computer Science student focused on **Machine Learning, Data Science, and Software Development**.
-I build real-world projects involving **computer vision, explainable AI, and data-driven systems**.
+Passionate Computer Science graduate with hands-on experience in ServiceNow development, Java programming, SQL, and enterprise workflow automation.
 
-I’m particularly interested in:
+Skilled in designing custom ServiceNow applications, implementing business process automation, integrating AI services through REST APIs, and developing data-driven solutions.
 
-* AI-based problem solving
-* Real-time systems
-* Cybersecurity and data analytics
+Currently seeking opportunities as a:
+
+* ServiceNow Developer
+* ServiceNow Administrator
+* Software Engineer
+* Java Developer
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Languages:**
-Java, Python, C, SQL
+### ServiceNow
 
-**Web Technologies:**
-HTML, CSS, JavaScript
+* ITSM
+* Flow Designer
+* Business Rules
+* Client Scripts
+* UI Policies
+* ACLs
+* Record Producers
+* Notifications
+* Reports & Dashboards
+* REST Integrations
+* Service Portal
 
-**Developer Tools:**
-Git, GitHub, VS Code, Eclipse, Oracle VirtualBox
+### Programming Languages
 
-**Databases & Cloud:**
-MySQL, MongoDB
+* Java
+* Python
+* SQL
+* C
 
-**Core Concepts:**
-OOPs, DBMS, Operating Systems, SDLC
+### Web Technologies
 
----
+* HTML
+* CSS
+* JavaScript
 
-## 📌 Projects
+### Databases
 
-### 🚢 Real-Time Boat Detection System (YOLOv5)
+* MySQL
+* MongoDB
 
-🔗 [View Project](https://github.com/Sherla-Ram/Yolov5-Boat-Detection-Using-Satellite-Imagery)
+### Tools
 
-* Built a real-time maritime surveillance model using YOLOv5
-* Trained on **8,976 images** with optimized hyperparameters
-* Achieved **15–30 FPS** with low latency (30–60 ms)
-* Used OpenCV for real-time visualization
-* Applied dataset engineering via Roboflow
+* ServiceNow
+* Git
+* GitHub
+* VS Code
+* Eclipse
 
----
+### Core Concepts
 
-### 🧬 Explainable AI for Rare Disease Diagnostics
-
-🔗 [View Project](https://github.com/Sherla-Ram/Rare-Genetic-Diseases-Detection-In-Human-Using-XAI)
-
-* Developed AI model to detect **5 rare genetic disorders**
-* Achieved:
-
-  * **94% Accuracy**
-  * **92% Precision**
-  * **91% Recall**
-* Integrated **LIME** for explainability
-* Built modular pipeline using OpenCV
-
----
-
-## 🎓 Education
-
-* **B.Tech in CSE (Data Science)**
-  CMR Institute of Technology (2023–2027) — CGPA: 8.32
-
-* **Intermediate (MPC)**
-  Geethanjeli Junior College — 97.8%
-
-* **SSC (Class X)**
-  Sri Krishnaveni High School — CGPA: 10
+* OOP
+* DBMS
+* Operating Systems
+* Computer Networks
+* SDLC
+* DSA
 
 ---
 
-## 📜 Certifications
+## 📌 Featured Projects
 
-* CS50x – Harvard University
-* AI Foundation – Hexart
-* Data Analytics – Deloitte
+### 🏛️ Smart Government Citizen Service Assistant | ServiceNow + Gemini AI
+
+* Developed a custom ServiceNow application for citizen complaint and government service request management using custom tables, modules, forms, and Record Producers.
+* Integrated Google Gemini AI with ServiceNow using REST APIs and Async Business Rules to analyze citizen complaints and generate AI-powered recommendations.
+* Implemented Business Rules to automate complaint routing, department assignment, status management, and workflow processing.
+* Designed interactive dashboards and reports to monitor complaint trends, department workloads, priority distribution, and service request status.
+* Built data relationships using reference fields across Citizen, Complaint, Department, Service Request, and AI Interaction tables.
+* Utilized Flow Designer, Notifications, REST Messages, Business Rules, Record Producers, and Reporting for end-to-end automation.
+
+---
+
+### 👨‍💼 Employee Onboarding & Query Management System | ServiceNow
+
+* Built a ServiceNow application combining employee onboarding workflows and HR query management.
+* Designed custom tables, forms, modules, and business rules.
+* Implemented approval workflows and automated notifications.
+* Applied role-based access control and process automation.
+
+---
+
+### 🤖 AI Chatbot | Python + Groq API
+
+* Developed a conversational AI chatbot using the Groq API.
+* Implemented context-aware multi-turn conversations.
+* Applied prompt engineering techniques for improved responses.
+* Built a clean command-line interface for user interaction.
+
+---
+
+### 💰 Finance Tracker | Java
+
+* Developed a console-based finance management application using Java and OOP concepts.
+* Implemented expense tracking, deletion, reporting, and calculations.
+* Utilized file handling for persistent data storage.
+* Applied collections and modular programming principles.
+
+---
+
+## 🏆 Certifications
+
+* ServiceNow Certified System Administrator (CSA)
+* ServiceNow Certified Application Developer (CAD)
+* CS50x: Introduction to Programming with Python – Harvard University
 * Generative AI – Google
-* Cyber Security – Deloitte
-
----
-
-## 💡 Strengths
-
-* Fast learner
-* Problem-solving mindset
-* Strong attention to detail
-* Adaptable and consistent
+* Smart Coder – Smart Interviews
 
 ---
 
 ## 📈 Current Focus
 
-* Improving **Data Structures & Algorithms (Java)**
-* Building more **production-level ML projects**
-* Preparing for **Cyber Security roles (GenC Pro)**
+* Advanced ServiceNow Development
+* Enterprise Workflow Automation
+* Java DSA & Problem Solving
+* AI Integrations in ServiceNow
+* ITSM Best Practices
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ramsherla\&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ramsherla\&layout=compact)
 
 ---
 
 ## 🤝 Let's Connect
 
-If you’re working on something interesting or hiring, feel free to reach out.
+I'm open to ServiceNow Developer, ServiceNow Administrator, and Software Engineering opportunities.
 
 📧 [sherlaramcharan25@gmail.com](mailto:sherlaramcharan25@gmail.com)
-🔗 https://linkedin.com/in/ramcharan-sherla
-
----
+🔗 LinkedIn: https://linkedin.com/in/ramcharan-sherla
